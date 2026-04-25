@@ -215,16 +215,16 @@ button {
   background: linear-gradient(135deg, #83e0ff, #a476ff);
   background-clip: text;
   -webkit-background-clip: text;
-  font-size: clamp(3.6rem, 4.8vw, 5.2rem);
+  font-size:  55px;
   color: transparent;
 }
 
 .animated-title {
   margin: 1rem 0 0;
   font-size: clamp(2.15rem, 3vw, 3.25rem);
-  line-height: 1.05;
-  font-weight: 600;
-  min-height: 3rem;
+  line-height: 1.00;
+  font-weight: 550;
+  min-height: 2rem;
 }
 
 .hero-text {
